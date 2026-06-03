@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — Chord</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+ 
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo"><img src="../img/Group 2.svg" alt="" width="150px" height="auto"></a>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="about.html">О компании</a></li>
+                    <li><a href="news.html">Новости</a></li>
+                    <li><a href="catalog.html">Продукция</a></li>
+                    <li><a href="shops.html">Магазины</a></li>
+                    <li><a href="rex.html">Отзывы</a></li>
+                    <li><a href="contact.html" class="active" style="color: var(--color-accent); border-bottom: 2px solid var(--color-accent);">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Поиск инструментов...">
+                    
+                </div>
+                <button class="cart-icon-btn" id="cartBtn">
+                    🛒 <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+   
+    <main class="container page-contacts">
+        
+       
+        <h1 class="contacts-page-title">СВЯЖИТЕСЬ С НАМИ</h1>
+
+        <div class="contacts-layout">
+            
+          
+            <div class="contacts-info-column">
+                
+                <div class="contacts-card">
+                    <h3>Главный офис</h3>
+                    <p class="contacts-item"><strong>Адрес:</strong> г. Москва, ул. Музыкальная, д. 7</p>
+                    <p class="contacts-item"><strong>Телефон:</strong> +7 (495) 700-12-34</p>
+                    <p class="contacts-item"><strong>Email:</strong> info@chord-music.ru</p>
+                </div>
+                
+               
+                <div class="contacts-card social-card">
+                    <h3>Мы в сети</h3>
+                    <p class="contacts-item">Следите за новыми поступлениями инструментов, акциями и мастер-классами в наших сообществах.</p>
+                </div>
+            </div>
+
+          
+            <div class="contacts-form-column">
+                <div class="contacts-form-container">
+                    <h3>Напишите нам</h3>
+                    <form class="contacts-feedback-form">
+                        <input type="text" class="contacts-input" placeholder="Ваше имя" required>
+                        <input type="email" class="contacts-input" placeholder="Ваш Email" required>
+                        <textarea class="contacts-textarea" placeholder="Ваше сообщение или вопрос..." rows="4" required></textarea>
+                        <button type="submit" class="btn btn-primary contacts-submit-btn">Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+   
+    <footer>
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <div class="footer-logo">🎹 Chord</div>
+                <div class="footer-about">Музыкальный эксперт в вашем городе с 2018 года. Только оригинальные бренды.</div>
+                <div class="social-links"><div class="social-box">vk</div><div class="social-box"><a  style="font-size: 10px; text-decoration: none; color: #cbd5e1;" href="../Отчет 1.pdf" target="_blank" rel="noopener noreferrer">Oтчет</a></div></div>
+            </div>
+            <div class="footer-col">
+                <h3>Каталог</h3>
+                <ul><li><a href="#">Гитары</a></li><li><a href="#">Клавишные</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h3>Сервис</h3>
+                <ul><li><a href="#">Доставка</a></li><li><a href="#">Гарантия</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h3>Контакты</h3>
+                <ul><li>г. Москва, ул. Музыкальная, 7</li><li>8 (800) 700-12-34</li></ul>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 Chord Music. Все права защищены.</p></div>
+    </footer>
+    <div id="mobileModal" style="display: none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(15, 23, 42, 0.7); backdrop-filter: blur(4px); z-index: 999999 !important; justify-content: flex-end; align-items: stretch;">
+    <div style="background: #ffffff !important; width: 300px; height: 100vh; padding: 80px 24px 24px 24px; box-shadow: -10px 0 30px rgba(0,0,0,0.3); position: relative; box-sizing: border-box; display: flex !important; flex-direction: column !important; z-index: 1000000 !important;">
+        
+     
+        <button id="closeModal" style="position: absolute !important; top: 20px !important; right: 24px !important; background: none !important; border: none !important; font-size: 38px !important; cursor: pointer !important; color: #1e293b !important; padding: 0 !important; line-height: 1 !important; z-index: 1000001 !important; width: auto !important; height: auto !important;">&times;</button>
+        
+    
+        <div style="color: #1e293b !important; font-size: 22px !important; font-weight: bold !important; margin-bottom: 30px !important; display: block !important; border-bottom: 2px solid #e2e8f0 !important; padding-bottom: 10px !important;">Навигация</div>
+
+     
+        <div style="display: block !important; width: 100% !important;">
+            <a href="about.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important; border-bottom: 1px solid #f1f5f9 !important;">О компании</a>
+            <a href="news.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important; border-bottom: 1px solid #f1f5f9 !important;">Новости</a>
+            <a href="catalog.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important; border-bottom: 1px solid #f1f5f9 !important;">Продукция</a>
+            <a href="shops.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important; border-bottom: 1px solid #f1f5f9 !important;">Магазины</a>
+            <a href="rex.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important; border-bottom: 1px solid #f1f5f9 !important;">Отзывы</a>
+            <a href="contact.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important;">Контакты</a>
+        </div>
+
+    </div>
+</div>
+
+
+<div id="cartModal" class="cart-modal">
+    <div class="cart-modal-content animate-fade">
+        <div class="cart-modal-header">
+            <h3>Ваша корзина</h3>
+            <button class="close-btn" id="closeCartModal">&times;</button>
+        </div>
+        <div class="cart-modal-body">
+            <p class="empty-cart-text">В корзине пока ничего нет</p>
+            
+        </div>
+        <div class="cart-modal-footer">
+            <button class="btn btn-primary checkout-btn" disabled>Оформить заказ</button>
+        </div>
+    </div>
+</div>
+    
+<script src="../js/main.js"></script>
+</body>
+</html>

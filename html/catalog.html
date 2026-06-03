@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог продукции — Chord</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo"><img src="../img/Group 2.svg" alt="" width="150px" height="auto"></a>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="about.html">О компании</a></li>
+                    <li><a href="news.html">Новости</a></li>
+                    <li><a href="catalog.html" class="active" style="color: var(--color-accent); border-bottom: 2px solid var(--color-accent);">Продукция</a></li>
+                    <li><a href="shops.html">Магазины</a></li>
+                    <li><a href="rex.html">Отзывы</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Поиск инструментов...">
+                    
+                </div>
+                <button class="cart-icon-btn" id="cartBtn">
+                    🛒 <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    
+    <main class="container page-catalog">
+        
+        
+        <div class="catalog-top-bar">
+            <h1 class="catalog-title">КАТАЛОГ ИНСТРУМЕНТОВ</h1>
+            <div class="catalog-sort">
+                <select id="sortSelect">
+                    <option value="popular">По популярности</option>
+                    <option value="price-asc">Сначала дешевые</option>
+                    <option value="price-desc">Сначала дорогие</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="catalog-layout">
+            
+            <aside class="catalog-sidebar">
+                <div class="filter-section">
+                    <h3>Категории</h3>
+                    <label class="filter-item">
+                        <input type="checkbox" checked>
+                        <span>Гитары</span>
+                    </label>
+                    <label class="filter-item">
+                        <input type="checkbox">
+                        <span>Клавишные</span>
+                    </label>
+                    <label class="filter-item">
+                        <input type="checkbox">
+                        <span>Ударные</span>
+                    </label>
+                    <label class="filter-item">
+                        <input type="checkbox">
+                        <span>Студийный звук</span>
+                    </label>
+                </div>
+            </aside>
+
+            
+            <div class="catalog-main">
+                <div class="products-grid catalog-grid">
+                   
+                    <div class="product-card" data-id="1">
+                        <div class="img-placeholder"><img src="../img/600x600_1_normal_3e2dd93082330ba91e0bd98575b3.webp" alt=""></div>
+                        <div class="product-title">Акустическая гитара</div>
+                        <div class="product-desc">6 строк, матовое покрытие.</div>
+                        <div class="product-footer">
+                            <div class="product-price" data-price="12500">12 500 ₽</div>
+                            <button class="btn btn-primary buy-btn">Купить</button>
+                        </div>
+                    </div>
+                  
+                    <div class="product-card" data-id="2">
+                        <div class="img-placeholder"><img src="../img/1200x1200_1_normal_2b846c4ccda30328ecc6301e148c.webp" alt="" srcset=""></div>
+                        <div class="product-title">Электрогитара ST</div>
+                        <div class="product-desc">Классическая форма, 3 сингла.</div>
+                        <div class="product-footer">
+                            <div class="product-price" data-price="28900">28 900 ₽</div>
+                            <button class="btn btn-primary buy-btn">Купить</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-id="3">
+                        <div class="img-placeholder"><img src="../img/8278466850.jpg" alt="" srcset=""></div>
+                        <div class="product-title">Бас-гитара 4 струны</div>
+                        <div class="product-desc">Глубокое плотное звучание.</div>
+                        <div class="product-footer">
+                            <div class="product-price" data-price="34000">34 000 ₽</div>
+                            <button class="btn btn-primary buy-btn">Купить</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-id="4">
+                        <div class="img-placeholder"><img src="../img/s-l1600 (1).jpg" alt="" srcset=""></div>
+                        <div class="product-title">Синтезатор 61 клавиша</div>
+                        <div class="product-desc">Обучающие программы, эффекты.</div>
+                        <div class="product-footer">
+                            <div class="product-price" data-price="19500">19 500 ₽</div>
+                            <button class="btn btn-primary buy-btn">Купить</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-id="5">
+                        <div class="img-placeholder"><img src="../img/tsifrovoe-pianino-yamaha-ydp-145r-palisandr-a-125378-350688.webp" alt="" srcset=""></div>
+                        <div class="product-title">Цифровое пианино</div>
+                        <div class="product-desc">Молоточковая механика ключей.</div>
+                        <div class="product-footer">
+                            <div class="product-price" data-price="58000">58 000 ₽</div>
+                            <button class="btn btn-primary buy-btn">Купить</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-id="6">
+                        <div class="img-placeholder"><img src="../img/vnnd4d014jskk1m61fy50bc5eifjeb4n.jpg" alt=""></div>
+                        <div class="product-title">Электронные барабаны</div>
+                        <div class="product-desc">Тихие тренировки дома, 15 китов.</div>
+                        <div class="product-footer">
+                            <div class="product-price" data-price="42900">42 900 ₽</div>
+                            <button class="btn btn-primary buy-btn">Купить</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-id="7">
+                        <div class="img-placeholder"><img src="../img/64c718cc-5fc9-418e-914a-45f7fb67c088.jpg" alt=""></div>
+                        <div class="product-title">Студийный микрофон</div>
+                        <div class="product-desc">Конденсаторный, кардиоида.</div>
+                        <div class="product-footer">
+                            <div class="product-price" data-price="11200">11 200 ₽</div>
+                            <button class="btn btn-primary buy-btn">Купить</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-id="8">
+                        <div class="img-placeholder"><img src="../img/6842569227.jpg" alt="" srcset=""></div>
+                        <div class="product-title">Звуковая карта 2x2</div>
+                        <div class="product-desc">Низкая задержка, 24-бит/192кГц.</div>
+                        <div class="product-footer">
+                            <div class="product-price" data-price="14500">14 500 ₽</div>
+                            <button class="btn btn-primary buy-btn">Купить</button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card" data-id="9">
+                        <div class="img-placeholder"><img src="../img/q93_2049752422d72cf188789c74ad3d21debf8e4d4078fb1f75d8841d9fe4dbff13.jpg" alt="" srcset=""></div>
+                        <div class="product-title">Студийные мониторы (пара)</div>
+                        <div class="product-desc">Линейная АЧХ, чистый микс.</div>
+                        <div class="product-footer">
+                            <div class="product-price" data-price="26000">26 000 ₽</div>
+                            <button class="btn btn-primary buy-btn">Купить</button>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <div class="catalog-pagination">
+                    <a href="#" class="page-num active">1</a>
+                    <a href="#" class="page-num">2</a>
+                    <a href="#" class="page-num">3</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Ваша корзина</h2>
+                <button class="modal-close" id="modalClose">&times;</button>
+            </div>
+            <div class="cart-items-list" id="cartItemsList"></div>
+            <div class="modal-footer">
+                <span>Итого:</span>
+                <span id="cartTotalSum">0 ₽</span>
+            </div>
+            <button class="btn btn-primary" style="width: 100%; margin-top: 20px;">Оформить заказ</button>
+        </div>
+    </div>
+
+  
+    <footer>
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <div class="footer-logo">🎹 Chord</div>
+                <div class="footer-about">Музыкальный эксперт в вашем городе с 2018 года. Только оригинальные бренды.</div>
+                <div class="social-links"><div class="social-box">vk</div><div class="social-box"><a  style="font-size: 10px; text-decoration: none; color: #cbd5e1;" href="../Отчет 1.pdf" target="_blank" rel="noopener noreferrer">Oтчет</a></div></div>
+            </div>
+            <div class="footer-col">
+                <h3>Каталог</h3>
+                <ul><li><a href="#">Гитары</a></li><li><a href="#">Клавишные</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h3>Сервис</h3>
+                <ul><li><a href="#">Доставка</a></li><li><a href="#">Гарантия</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h3>Контакты</h3>
+                <ul><li>г. Москва, ул. Музыкальная, 7</li><li>8 (800) 700-12-34</li></ul>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 Chord Music. Все права защищены.</p></div>
+    </footer>
+
+<div id="mobileModal" class="mobile-modal">
+    <div class="modal-content">
+        <button class="close-btn" id="closeModal">&times;</button>
+        <nav class="modal-nav">
+            <ul>
+                <li><a href="about.html">О компании</a></li>
+                <li><a href="news.html">Новости</a></li>
+                <li><a href="catalog.html" class="active">Продукция</a></li>
+                <li><a href="shops.html">Магазины</a></li>
+                <li><a href="rex.html">Отзывы</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</div>
+<div id="mobileModal" style="display: none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(15, 23, 42, 0.7); backdrop-filter: blur(4px); z-index: 999999 !important; justify-content: flex-end; align-items: stretch;">
+    <div style="background: #ffffff !important; width: 300px; height: 100vh; padding: 80px 24px 24px 24px; box-shadow: -10px 0 30px rgba(0,0,0,0.3); position: relative; box-sizing: border-box; display: flex !important; flex-direction: column !important; z-index: 1000000 !important;">
+        
+     
+        <button id="closeModal" style="position: absolute !important; top: 20px !important; right: 24px !important; background: none !important; border: none !important; font-size: 38px !important; cursor: pointer !important; color: #1e293b !important; padding: 0 !important; line-height: 1 !important; z-index: 1000001 !important; width: auto !important; height: auto !important;">&times;</button>
+        
+    
+        <div style="color: #1e293b !important; font-size: 22px !important; font-weight: bold !important; margin-bottom: 30px !important; display: block !important; border-bottom: 2px solid #e2e8f0 !important; padding-bottom: 10px !important;">Навигация</div>
+
+     
+        <div style="display: block !important; width: 100% !important;">
+            <a href="about.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important; border-bottom: 1px solid #f1f5f9 !important;">О компании</a>
+            <a href="news.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important; border-bottom: 1px solid #f1f5f9 !important;">Новости</a>
+            <a href="catalog.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important; border-bottom: 1px solid #f1f5f9 !important;">Продукция</a>
+            <a href="shops.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important; border-bottom: 1px solid #f1f5f9 !important;">Магазины</a>
+            <a href="rex.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important; border-bottom: 1px solid #f1f5f9 !important;">Отзывы</a>
+            <a href="contact.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important;">Контакты</a>
+        </div>
+
+    </div>
+</div>
+
+
+<div id="cartModal" class="cart-modal">
+    <div class="cart-modal-content animate-fade">
+        <div class="cart-modal-header">
+            <h3>Ваша корзина</h3>
+            <button class="close-btn" id="closeCartModal">&times;</button>
+        </div>
+        <div class="cart-modal-body">
+            <p class="empty-cart-text">В корзине пока ничего нет</p>
+            
+        </div>
+        <div class="cart-modal-footer">
+            <button class="btn btn-primary checkout-btn" disabled>Оформить заказ</button>
+        </div>
+    </div>
+</div>
+    
+<script src="../js/main.js"></script>
+</body>
+</html>

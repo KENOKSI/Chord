@@ -1,0 +1,18 @@
+:root {
+    
+    --color-accent: #DB8084;         
+    --color-primary: #23314A;        
+    --color-muted: #8FA1B1;          
+    
+   
+    --color-accent-hover: #c46b6f;   
+    --color-muted-hover: #758797;    
+    --color-bg-light: #f8fafc;       
+    --color-border: #cbd5e1;         
+    --color-text: #1e293b;           
+    
+   
+    --container-width: 1200px;
+    --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --transition-fast: 0.2s ease-in-out;
+}

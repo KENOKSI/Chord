@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chord — Музыкальный магазин | Гитары, клавишные, барабаны</title>
+   
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+   
+    <header>
+        <div class="container header-inner">
+            <a href="catalog.html" class="logo"><img src="../img/Group 2.svg" alt="" width="150px" height="auto"></a>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="about.html">О компании</a></li>
+                    <li><a href="news.html">Новости</a></li>
+                    <li><a href="catalog.html">Продукция</a></li>
+                    <li><a href="shops.html">Магазины</a></li>
+                    <li><a href="rex.html">Отзывы</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                </ul>
+            </nav>
+              <div class="header-icons">
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Поиск инструментов...">
+                    
+                </div>
+                <button class="cart-icon-btn" id="cartBtn">
+                    🛒 <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+  
+ <div class="hero">
+    <div class="container hero-content">
+        
+        <div class="hero-3d-wrapper">
+            <img src="../img/aehxr-5w98p.webp" alt="Chord 3D Logo" class="hero-3d-logo">
+        </div>
+        
+        <h1>Твой идеальный звук</h1>
+        <p>Широкий ассортимент музыкальных инструментов: от классических акустических гитар до профессионального студийного оборудования.</p>
+        <div class="hero-buttons">
+            <button class="btn btn-primary">В каталог</button>
+            <button class="btn btn-secondary">Все акции</button>
+        </div>
+    </div>
+</div>
+
+  
+    <div class="container">
+        
+  
+      <section>
+    <div class="section-title">Популярные категории</div>
+    <div class="categories-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;">
+        
+      
+        <div class="category-card" style="background: white; border: 1px solid #cbd5e1; padding: 15px; text-align: center; border-radius: 4px; display: flex; flex-direction: column;">
+       
+            <div class="img-placeholder" style="border: none; padding: 0; background: none; width: 100%; height: 140px; overflow: hidden; border-radius: 4px; position: relative; display: block;">
+              
+                <img src="../img/acoustic-guitar-close-up_632261-11558.jpg" alt="Гитары" style="width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; -webkit-user-drag: none; user-select: none;">
+            </div>
+            <div class="category-title" style="margin-top: 12px; font-weight: bold; color: #23314A; font-size: 16px;">Гитары</div>
+        </div>
+
+        
+        <div class="category-card" style="background: white; border: 1px solid #cbd5e1; padding: 15px; text-align: center; border-radius: 4px; display: flex; flex-direction: column;">
+            <div class="img-placeholder" style="border: none; padding: 0; background: none; width: 100%; height: 140px; overflow: hidden; border-radius: 4px; position: relative; display: block;">
+                
+                <img src="../img/istockphoto-1398897589-612x612.jpg" alt="Клавишные" style="width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; -webkit-user-drag: none; user-select: none;">
+            </div>
+            <div class="category-title" style="margin-top: 12px; font-weight: bold; color: #23314A; font-size: 16px;">Клавишные</div>
+        </div>
+
+        
+        <div class="category-card" style="background: white; border: 1px solid #cbd5e1; padding: 15px; text-align: center; border-radius: 4px; display: flex; flex-direction: column;">
+            <div class="img-placeholder" style="border: none; padding: 0; background: none; width: 100%; height: 140px; overflow: hidden; border-radius: 4px; position: relative; display: block;">
+               
+                <img src="../img/stage-set-drums-kit-and-cymbal-free-photo.jpg" alt="Ударные" style="width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; -webkit-user-drag: none; user-select: none;">
+            </div>
+            <div class="category-title" style="margin-top: 12px; font-weight: bold; color: #23314A; font-size: 16px;">Ударные</div>
+        </div>
+
+       
+        <div class="category-card" style="background: white; border: 1px solid #cbd5e1; padding: 15px; text-align: center; border-radius: 4px; display: flex; flex-direction: column;">
+            <div class="img-placeholder" style="border: none; padding: 0; background: none; width: 100%; height: 140px; overflow: hidden; border-radius: 4px; position: relative; display: block;">
+                
+                <img src="../img/close-up-microphone-against-white-background_1048944-28017227.jpg" alt="Студийный звук" style="width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; -webkit-user-drag: none; user-select: none;">
+            </div>
+            <div class="category-title" style="margin-top: 12px; font-weight: bold; color: #23314A; font-size: 16px;">Студийный звук</div>
+        </div>
+
+    </div>
+</section>
+
+
+   
+        <section>
+            <div class="section-title">Наша продукция</div>
+            <div class="products-grid">
+            
+                <div class="product-card" data-id="1">
+                    <div class="img-placeholder"><img src="../img/6289334343.jpg" alt=""></div>
+                    <div class="product-title">Электрогитара Stratocaster</div>
+                    <div class="product-desc">Классический рок-звук, корпус из ольхи, три сингловых звукоснимателя. Идеально для соло и ритма.</div>
+                    <div class="product-footer">
+                        <div class="product-price" data-price="45900">45 900 ₽</div>
+                        <button class="btn btn-primary buy-btn" style="padding: 8px 15px;">Купить</button>
+                    </div>
+                </div>
+               
+                <div class="product-card" data-id="2">
+                    <div class="img-placeholder"><img src="../img/x_1_normal_44dbca79279e435682b294470a99.webp" alt=""></div>
+                    <div class="product-title">Цифровое пианино (88 клавиш)</div>
+                    <div class="product-desc">Полноразмерная взвешенная клавиатура с молоточковой механикой. Реалистичное звучание гранд-рояля.</div>
+                    <div class="product-footer">
+                        <div class="product-price" data-price="62500">62 500 ₽</div>
+                        <button class="btn btn-primary buy-btn" style="padding: 8px 15px;">Купить</button>
+                    </div>
+                </div>
+            
+                <div class="product-card" data-id="3">
+                    <div class="img-placeholder"><img src="../img/Yamaha_PSR_E473_Black_n15.webp" alt="" srcset=""></div>
+                    <div class="product-title">Компактный синтезатор</div>
+                    <div class="product-desc">61 динамическая клавиша, более 400 встроенных тембров и стилей автоаккомпанемента для творчества.</div>
+                    <div class="product-footer">
+                        <div class="product-price" data-price="24900">24 900 ₽</div>
+                        <button class="btn btn-primary buy-btn" style="padding: 8px 15px;">Купить</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       <section class="promo-section">
+    <div class="promo-block">
+        <!-- Левая колонка: Видео-баннер -->
+        <div class="img-placeholder">
+            <video autoplay muted loop playsinline>
+                <source src="../img/игра на гитаре.mp4" type="video/mp4">
+                Ваш браузер не поддерживает тег видео.
+            </video>
+        </div>
+        
+        <!-- Правая колонка: Текст -->
+        <div class="promo-text">
+            <h2>Учись играть вместе с Chord!</h2>
+            <p>При покупке любого музыкального инструмента вы получаете первый месяц обучения в нашей онлайн-школе абсолютно бесплатно.</p>
+            <p>Опытные преподаватели, гибкий график и индивидуальная программа помогут вам быстро освоить гитару, клавишные или барабаны с нуля.</p>
+        </div>
+    </div>
+</section>
+
+    </div>
+
+    
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Ваша корзина</h2>
+                <button class="modal-close" id="modalClose">&times;</button>
+            </div>
+            <div class="cart-items-list" id="cartItemsList">
+              
+            </div>
+            <div class="modal-footer">
+                <span>Итого:</span>
+                <span id="cartTotalSum">0 ₽</span>
+            </div>
+            <button class="btn btn-primary" style="width: 100%; margin-top: 20px;">Оформить заказ</button>
+        </div>
+    </div>
+
+   
+    <footer>
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <div class="footer-logo"><img src="../img/Group 3.svg" alt="" width="100px" height="auto"></div>
+                <div class="footer-about">Музыкальный эксперт в вашем городе с 2018 года. Только оригинальные бренды и сертифицированное оборудование.</div>
+                <div class="social-links">
+                    <div class="social-box">vk</div>
+                    <div class="social-box">tg</div>
+                    <div class="social-box" ><a  style="font-size: 10px; text-decoration: none; color: #cbd5e1;" href="../Отчет 1.pdf" target="_blank" rel="noopener noreferrer">Oтчет</a></div>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Каталог</h3>
+                <ul>
+                    <li><a href="#">Гитары</a></li>
+                    <li><a href="#">Клавишные</a></li>
+                    <li><a href="#">Микрофоны</a></li>
+                    <li><a href="#">Аксессуары</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Сервис</h3>
+                <ul>
+                    <li><a href="#">Доставка</a></li>
+                    <li><a href="#">Рассрочка</a></li>
+                    <li><a href="#">Настройка</a></li>
+                    <li><a href="#">Гарантия</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Контакты</h3>
+                <ul>
+                    <li><a href="#">г. Москва, ул. Музыкальная, 7</a></li>
+                    <li><a href="#">8 (800) 700-12-34</a></li>
+                    <li><a href="#">info@chord-music.ru</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Chord Music. Все права защищены.</p>
+        </div>
+    </footer>
+
+<div id="mobileModal" style="display: none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(15, 23, 42, 0.7); backdrop-filter: blur(4px); z-index: 999999 !important; justify-content: flex-end; align-items: stretch;">
+    <div style="background: #ffffff !important; width: 300px; height: 100vh; padding: 80px 24px 24px 24px; box-shadow: -10px 0 30px rgba(0,0,0,0.3); position: relative; box-sizing: border-box; display: flex !important; flex-direction: column !important; z-index: 1000000 !important;">
+        
+     
+        <button id="closeModal" style="position: absolute !important; top: 20px !important; right: 24px !important; background: none !important; border: none !important; font-size: 38px !important; cursor: pointer !important; color: #1e293b !important; padding: 0 !important; line-height: 1 !important; z-index: 1000001 !important; width: auto !important; height: auto !important;">&times;</button>
+        
+    
+        <div style="color: #1e293b !important; font-size: 22px !important; font-weight: bold !important; margin-bottom: 30px !important; display: block !important; border-bottom: 2px solid #e2e8f0 !important; padding-bottom: 10px !important;">Навигация</div>
+
+     
+        <div style="display: block !important; width: 100% !important;">
+            <a href="about.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important; border-bottom: 1px solid #f1f5f9 !important;">О компании</a>
+            <a href="news.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important; border-bottom: 1px solid #f1f5f9 !important;">Новости</a>
+            <a href="catalog.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important; border-bottom: 1px solid #f1f5f9 !important;">Продукция</a>
+            <a href="shops.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important; border-bottom: 1px solid #f1f5f9 !important;">Магазины</a>
+            <a href="rex.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important; border-bottom: 1px solid #f1f5f9 !important;">Отзывы</a>
+            <a href="contact.html" style="text-decoration: none !important; font-size: 18px !important; color: #1e293b !important; font-weight: 600 !important; display: block !important; padding: 12px 0 !important;">Контакты</a>
+        </div>
+
+    </div>
+</div>
+
+
+<div id="cartModal" class="cart-modal">
+    <div class="cart-modal-content animate-fade">
+        <div class="cart-modal-header">
+            <h3>Ваша корзина</h3>
+            <button class="close-btn" id="closeCartModal">&times;</button>
+        </div>
+        <div class="cart-modal-body">
+            <p class="empty-cart-text">В корзине пока ничего нет</p>
+            
+        </div>
+        <div class="cart-modal-footer">
+            <button class="btn btn-primary checkout-btn" disabled>Оформить заказ</button>
+        </div>
+    </div>
+</div>
+   
+<div id="cartModal" style="display: none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(4px); z-index: 999999; justify-content: center; align-items: center;">
+    <div style="background: #ffffff; width: 90%; max-width: 500px; border-radius: 8px; padding: 24px; box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1); position: relative; box-sizing: border-box; display: flex; flex-direction: column;">
+        
+        
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0; padding-bottom: 12px; margin-bottom: 16px;">
+            <h3 style="margin: 0; font-size: 20px; color: #1e293b; font-family: sans-serif;">Ваша корзина</h3>
+            <button id="closeCartModal" style="background: none; border: none; font-size: 28px; cursor: pointer; color: #64748b; padding: 0; line-height: 1;">&times;</button>
+        </div>
+        
+        
+        <div id="cartItemsList" style="min-height: 150px; max-height: 300px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; color: #64748b; font-family: sans-serif;">
+            <p id="emptyCartText" style="text-align: center; margin: auto;">В корзине пока ничего нет</p>
+        </div>
+        
+        
+        <div style="border-top: 1px solid #e2e8f0; margin-top: 16px; padding-top: 16px; display: flex; flex-direction: column; gap: 12px;">
+            <div style="display: flex; justify-content: space-between; font-weight: bold; color: #1e293b; font-family: sans-serif;">
+                <span>Итого:</span>
+                <span id="cartTotalPrice">0 ₽</span>
+            </div>
+            <button class="btn btn-primary" id="checkoutBtn" style="width: 100%; padding: 12px; border: none; border-radius: 4px; background: #db7a80; color: white; font-weight: bold; cursor: pointer;" disabled>Оформить заказ</button>
+        </div>
+    </div>
+</div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
